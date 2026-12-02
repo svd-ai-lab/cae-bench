@@ -2,7 +2,7 @@
 
 CAE Bench evaluates AI agents on engineering work in simulation software. Each track defines the engineering input, the artifact an agent produces and the evidence used to evaluate it.
 
-[Leaderboard](https://svd-ai-lab.github.io/cae-bench/) · [Mesh examples](Mesh/) · [Request access](mailto:jiweiqi@svdailab.com?subject=CAE%20Bench%20task%20access)
+[Leaderboard](https://cae-bench.vercel.app/) · [Mesh examples](Mesh/) · [Request access](mailto:jiweiqi@svdailab.com?subject=CAE%20Bench%20task%20access)
 
 | Track | Status | Engineering task |
 | --- | --- | --- |
