@@ -1,0 +1,29 @@
+public class GridSpec {
+ public static final String UNIT="m";
+ public static final double SCALE=1.0;
+ public static final String STUDY="Study 1";
+ public static final int[] SHAPE={360,360,1};
+ public static final double[] LOW={-0.988,-0.299,0.0};
+ public static final double[] HIGH={-0.686,0.004,0.0};
+ public static final String[] FIELDS={"rolling_pipe_stress"};
+ public static final String[] EXPRESSIONS={"solid.misesGp"};
+ public static final String[] UNITS={"Pa"};
+ public static final String[] COMPONENTS={"comp1"};
+ public static final String[] GEOMETRIES={"geom1"};
+ public static final String[] STUDY_STEP_TYPES={""};
+ public static final String[] STUDY_STEP_LABELS={""};
+ public static final String[] PHYSICS={"solid"};
+ public static final int[] ENTITY_DIMENSIONS={2};
+ public static final boolean[] MASK_PROJECTED_BOUNDARY_POINTS={false};
+ public static final double[] EXTENTS={0};
+ public static final String[] MATERIAL_SELECTIONS={""};
+ public static final String[] SELECTIONS={""};
+ public static final String[] COORDINATE_FRAMES={"material"};
+ public static final boolean[] LOWERCASE_MATERIAL_COORDINATES={false};
+ public static final String[] PARAMETERS={"t"};
+ public static final String[][] STATE_PARAMETERS={{"t"}};
+ public static final double[][] STATE_VALUES={{4}};
+ public static final String[][] OUTER_PARAMETERS={{}};
+ public static final double[][] OUTER_VALUES={{}};
+ public static final String[] SOLUTIONS={"sol1"};
+}

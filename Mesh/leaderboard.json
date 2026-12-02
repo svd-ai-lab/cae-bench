@@ -1,0 +1,42 @@
+{
+  "cohort": "Paper cohort",
+  "recovery_tasks": 47,
+  "optimization_tasks": 22,
+  "models": [
+    {
+      "model": "GPT-6.2-Astra",
+      "recovered": 38,
+      "lower_rmse_than_default": 16
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "recovered": 37,
+      "lower_rmse_than_default": 16
+    },
+    {
+      "model": "GPT-6.2-Sol",
+      "recovered": 33,
+      "lower_rmse_than_default": 15
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "recovered": 31,
+      "lower_rmse_than_default": 13
+    },
+    {
+      "model": "Qwen-3.8 Flash",
+      "recovered": 21,
+      "lower_rmse_than_default": 6
+    },
+    {
+      "model": "GLM-5.3 Flash",
+      "recovered": 19,
+      "lower_rmse_than_default": 2
+    },
+    {
+      "model": "MiniMax M3.1 Flash",
+      "recovered": 10,
+      "lower_rmse_than_default": 0
+    }
+  ]
+}

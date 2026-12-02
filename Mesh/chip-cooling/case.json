@@ -1,0 +1,18 @@
+{
+  "objective": "Resolve the temperature distribution in the semiconductor chip under forced-air heat-sink cooling with surface-to-surface radiation.",
+  "study": "Study 2 With Radiation",
+  "fields": {
+    "response": {
+      "expression": "T",
+      "unit": "K",
+      "physics": "ht",
+      "mask_projected_points": true,
+      "study_step_type": "Stationary",
+      "selection_tag": "sel1"
+    }
+  },
+  "title": "Chip cooling",
+  "regime": "Appendix example",
+  "source_file": "chip_cooling.mph",
+  "source_url": "https://www.comsol.com/model/electronic-chip-cooling-47721"
+}

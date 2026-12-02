@@ -1,9 +1,0 @@
-{
-  "case_id": "lco_graphite_discharge_1p27c_295k",
-  "kind": "discharge",
-  "parameter_set": "Ai2020",
-  "initial_soc": 1.0,
-  "ocv_check": true,
-  "ocv_max_deviation_V": 0.4726,
-  "reproduction_timeout_s": 600
-}

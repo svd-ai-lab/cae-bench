@@ -1,0 +1,21 @@
+{
+  "objective": "Resolve the electron concentration across the silicon slab and ridge of the optical modulator at a bias parameter of 5 V.",
+  "study": "Study 1_Semiconductor",
+  "fields": {
+    "response": {
+      "expression": "semi.N",
+      "unit": "1/m^3",
+      "physics": "semi",
+      "mask_projected_points": true,
+      "study_step_type": "Stationary",
+      "parameters": {
+        "Va": 5
+      },
+      "entity_dimension": 2
+    }
+  },
+  "title": "Silicon photonic modulator",
+  "regime": "Recovery",
+  "source_file": "silicon_on_insulator_modulator.mph",
+  "source_url": "https://www.comsol.com/model/silicon-on-insulator-modulator-148411"
+}

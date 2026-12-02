@@ -1,0 +1,29 @@
+public class GridSpec {
+ public static final String UNIT="m";
+ public static final double SCALE=1.0;
+ public static final String STUDY="Study 2 With Radiation";
+ public static final int[] SHAPE={65,61,43};
+ public static final double[] LOW={0.0001,0.0001,-0.00395};
+ public static final double[] HIGH={0.0399,0.0399,-5e-05};
+ public static final String[] FIELDS={"response"};
+ public static final String[] EXPRESSIONS={"T"};
+ public static final String[] UNITS={"K"};
+ public static final String[] COMPONENTS={"comp1"};
+ public static final String[] GEOMETRIES={"geom1"};
+ public static final String[] STUDY_STEP_TYPES={"Stationary"};
+ public static final String[] STUDY_STEP_LABELS={""};
+ public static final boolean[] LOWERCASE_MATERIAL_COORDINATES={false};
+ public static final String[] PHYSICS={"ht"};
+ public static final int[] ENTITY_DIMENSIONS={3};
+ public static final boolean[] MASK_PROJECTED_BOUNDARY_POINTS={true};
+ public static final double[] EXTENTS={0};
+ public static final String[] MATERIAL_SELECTIONS={""};
+ public static final String[] SELECTIONS={"sel1"};
+ public static final String[] COORDINATE_FRAMES={""};
+ public static final String[] PARAMETERS={""};
+ public static final String[][] STATE_PARAMETERS={{}};
+ public static final double[][] STATE_VALUES={{}};
+ public static final String[][] OUTER_PARAMETERS={{}};
+ public static final double[][] OUTER_VALUES={{}};
+ public static final String[] SOLUTIONS={"sol2"};
+}

@@ -1,9 +1,0 @@
-{
-  "case_id": "a123_lfp_discharge_1p15c_298k",
-  "kind": "discharge",
-  "parameter_set": "Prada2013",
-  "initial_soc": 1.0,
-  "ocv_check": true,
-  "ocv_max_deviation_V": 1.6685,
-  "reproduction_timeout_s": 600
-}

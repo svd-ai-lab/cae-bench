@@ -1,0 +1,29 @@
+public class GridSpec {
+ public static final String UNIT="m";
+ public static final double SCALE=1.0;
+ public static final String STUDY="Study 1";
+ public static final int[] SHAPE={121,101,1};
+ public static final double[] LOW={0.0,-0.0025,0.0};
+ public static final double[] HIGH={0.05,0.0,0.0};
+ public static final String[] FIELDS={"response"};
+ public static final String[] EXPRESSIONS={"spf.U"};
+ public static final String[] UNITS={"m/s"};
+ public static final String[] COMPONENTS={"comp1"};
+ public static final String[] GEOMETRIES={"geom1"};
+ public static final String[] STUDY_STEP_TYPES={"Stationary"};
+ public static final String[] STUDY_STEP_LABELS={""};
+ public static final String[] PHYSICS={"spf"};
+ public static final int[] ENTITY_DIMENSIONS={2};
+ public static final boolean[] MASK_PROJECTED_BOUNDARY_POINTS={true};
+ public static final double[] EXTENTS={0.1};
+ public static final String[] MATERIAL_SELECTIONS={""};
+ public static final String[] SELECTIONS={""};
+ public static final String[] COORDINATE_FRAMES={""};
+ public static final boolean[] LOWERCASE_MATERIAL_COORDINATES={false};
+ public static final String[] PARAMETERS={"Ns"};
+ public static final String[][] STATE_PARAMETERS={{"Ns"}};
+ public static final double[][] STATE_VALUES={{0.5}};
+ public static final String[][] OUTER_PARAMETERS={{}};
+ public static final double[][] OUTER_VALUES={{}};
+ public static final String[] SOLUTIONS={"sol1"};
+}

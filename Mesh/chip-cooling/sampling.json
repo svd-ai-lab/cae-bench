@@ -1,0 +1,12 @@
+{
+  "fields": [
+    "response"
+  ],
+  "shape": [
+    65,
+    61,
+    43
+  ],
+  "output_fields": "fields.npz",
+  "output_mesh": "mesh.mph"
+}

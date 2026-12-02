@@ -1,0 +1,23 @@
+{
+  "objective": "von Mises stress in the wall of the hollow flexible pipe at t = 4 s after release into the rigid half-pipe. Retain the original gravity load and stick\u2013slip contact law; compare the pipe wall in its original material coordinates",
+  "study": "Study 1",
+  "fields": {
+    "rolling_pipe_stress": {
+      "expression": "solid.misesGp",
+      "unit": "Pa",
+      "physics": "solid",
+      "coordinate_frame": "material",
+      "entity_dimension": 2,
+      "boundary_extent": 0,
+      "time_s": 4
+    }
+  },
+  "title": "Transient rolling contact",
+  "regime": "Optimization",
+  "source_file": "transient_rolling_contact.mph",
+  "source_url": "https://www.comsol.com/model/transient-rolling-contact-39561",
+  "refinement_levels": [
+    1,
+    2
+  ]
+}

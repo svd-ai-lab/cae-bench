@@ -1,0 +1,20 @@
+import com.comsol.model.MeshFeature;
+import com.comsol.model.MeshSequence;
+import com.comsol.model.Model;
+import com.comsol.model.util.ModelUtil;
+
+public class Prepare {
+    public static void main(String[] args) throws Exception {
+        Model model = ModelUtil.loadCopy("reference", "source.mph");
+        MeshSequence mesh = model.component("comp1").mesh("mesh1");
+        mesh.create("studyref", "Refine");
+        mesh.feature("studyref").set("rmethod","longest");
+        mesh.feature("studyref").set("numrefine",@LEVEL@);
+        mesh.run();
+        for (String type : mesh.getTypes()) {
+            System.out.println("ELEMENTS=" + type + " " + mesh.getNumElem(type));
+        }
+        model.save("prepared.mph");
+        System.out.println("PREPARED_OK");
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "objective": "Resolve the mean flow speed across the periodic rotating-pipe section at swirl ratio Ns = 0.5.",
+  "study": "Study 1",
+  "fields": {
+    "response": {
+      "expression": "spf.U",
+      "unit": "m/s",
+      "physics": "spf",
+      "mask_projected_points": true,
+      "parameters": {
+        "Ns": 0.5
+      },
+      "study_step_type": "Stationary",
+      "entity_dimension": 2
+    }
+  },
+  "title": "Axially rotating pipe",
+  "regime": "Recovery",
+  "source_file": "rotating_pipe_swirling_jet.mph",
+  "source_url": "https://www.comsol.com/model/axially-rotating-pipe-and-swirling-jet-turbulent-flows-140251"
+}

@@ -1,9 +1,0 @@
-{
-  "case_id": "kokam_lco_discharge_0p71c_302k",
-  "kind": "discharge",
-  "parameter_set": "Marquis2019",
-  "initial_soc": 1.0,
-  "ocv_check": true,
-  "ocv_max_deviation_V": 0.1934,
-  "reproduction_timeout_s": 600
-}

@@ -1,0 +1,13 @@
+{
+  "fields": [
+    "current_density",
+    "von_mises"
+  ],
+  "shape": [
+    81,
+    33,
+    73
+  ],
+  "output_fields": "fields.npz",
+  "output_mesh": "mesh.mph"
+}

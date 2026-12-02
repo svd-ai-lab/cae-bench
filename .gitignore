@@ -94,3 +94,8 @@ lib/*/build/
 # it is serving (#534 item 5). Per-deploy, not per-commit -- it records what was
 # shipped, which is exactly the fact a tracked file could not carry.
 deploy/hwe-bench-log/.deploy-stamp.json
+
+# Locally generated Mesh examples
+/Mesh/runs/
+*.mph
+*.class

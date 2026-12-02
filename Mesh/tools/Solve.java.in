@@ -1,0 +1,31 @@
+import com.comsol.model.*;
+import com.comsol.model.util.ModelUtil;
+
+public class Solve {
+    public static void main(String[] args) throws Exception {
+        Model m = ModelUtil.loadCopy("case", "@MODEL@");
+        String requested = @STUDY@;
+        String selected = null;
+        for (String study : m.study().tags()) {
+            if (requested.isEmpty() || m.study(study).label().equals(requested)) {
+                if (selected != null) throw new IllegalStateException("Ambiguous study " + requested);
+                selected = study;
+            }
+        }
+        if (selected == null) throw new IllegalStateException("Missing study " + requested);
+        if (@DEFAULT@) {
+            for (String c : m.component().tags()) {
+                for (String tag : m.component(c).mesh().tags()) {
+                    MeshSequence mesh = m.component(c).mesh(tag);
+                    if (mesh.isGeometry()) continue;
+                    mesh.automatic(true);
+                    mesh.autoMeshSize(5);
+                    mesh.run();
+                }
+            }
+        }
+        m.study(selected).run();
+        m.save("solved.mph");
+        System.out.println("SOLVE_OK");
+    }
+}

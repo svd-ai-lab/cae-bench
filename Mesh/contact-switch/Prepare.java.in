@@ -1,0 +1,41 @@
+import com.comsol.model.MeshFeature;
+import com.comsol.model.MeshSequence;
+import com.comsol.model.Model;
+import com.comsol.model.util.ModelUtil;
+
+public class Prepare {
+    private static void scaleSize(MeshFeature size, double scale) {
+        String[] properties = {"hmax", "hmin", "hgrad", "hcurve", "hnarrow"};
+        double[] original = new double[properties.length];
+        for (int i = 0; i < properties.length; i++) {
+            original[i] = size.getDouble(properties[i]);
+        }
+        size.set("custom", "on");
+        for (int i = 0; i < properties.length; i++) {
+            size.set(properties[i], i < 2 ? scale * original[i] : original[i]);
+        }
+    }
+
+    private static void adjust(MeshFeature feature, double scale) {
+        if ("Size".equals(feature.getType())) {
+            scaleSize(feature, scale);
+        }
+        for (String tag : feature.feature().tags()) {
+            adjust(feature.feature(tag), scale);
+        }
+    }
+    public static void main(String[] args) throws Exception {
+        Model model = ModelUtil.loadCopy("reference", "source.mph");
+        MeshSequence mesh = model.component("comp1").mesh("mesh1");
+        double scale = @LEVEL@;
+        for (String tag : mesh.feature().tags()) {
+            adjust(mesh.feature(tag), scale);
+        }
+        mesh.run();
+        for (String type : mesh.getTypes()) {
+            System.out.println("ELEMENTS=" + type + " " + mesh.getNumElem(type));
+        }
+        model.save("prepared.mph");
+        System.out.println("PREPARED_OK");
+    }
+}

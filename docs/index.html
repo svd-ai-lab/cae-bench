@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://svd-ai-lab.github.io/cae-bench/">
+<meta name="theme-color" content="#f5f4ef">
+<title>CAE Bench · Engineering simulation benchmarks</title>
+<meta name="description" content="Benchmarks for AI agents working in engineering simulation. Explore the Mesh track, results and reproducible examples.">
+<style>
+:root{color-scheme:light;--ink:#192d30;--muted:#516265;--line:#ced7d4;--sea:#00695c;--blue:#446b94;--paper:#f5f4ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.4rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main,header,footer{max-width:1080px;margin:auto;padding-inline:clamp(20px,4vw,56px)}
+header,footer,.links,.section-head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header{padding-block:1.1rem;border-bottom:1px solid var(--line)}
+header a,footer a,.links a,.item,.track{color:var(--ink);text-decoration:none}
+header a:hover,footer a:hover,.links a:hover,.item:hover .example-title,.track[href]:hover strong{text-decoration:underline;text-underline-offset:4px}
+.brand{font-weight:740;letter-spacing:-.03em}
+nav,.links{display:flex;align-items:center;flex-wrap:wrap;gap:1.2rem}
+header nav{font-size:.87rem}
+.intro{padding:clamp(34px,5vw,62px) 0 1.4rem}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.08;letter-spacing:-.045em}
+h1{font-size:clamp(3.2rem,8vw,5.2rem);font-weight:630}
+.intro p{margin-top:.7rem;font-size:clamp(1.05rem,2.1vw,1.35rem);color:var(--muted)}
+.tracks{display:flex;flex-wrap:wrap;gap:.9rem;margin:.3rem 0 2.4rem}
+.track{display:inline-flex;gap:.85rem;align-items:baseline;border:1px solid var(--line);border-radius:5px;padding:.6rem 1rem;background:#e6efeb}
+.track[href]{border-color:#9cbcb0;color:#104e42}
+.track.planned{background:#ecece8;color:#626766}
+.track small{font-size:.78rem}
+section{padding:clamp(25px,4vw,42px) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.8rem,3.5vw,2.65rem);font-weight:660}
+.mesh{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:clamp(1.5rem,4vw,4rem)}
+.mesh p,.summary,.access p{color:var(--muted);margin-top:.8rem;max-width:68ch}
+.links{justify-content:flex-start;margin-top:1.15rem}
+.links a,.download{font-weight:630;font-size:.9rem;color:var(--sea);text-underline-offset:3px}
+figure{margin:0}figure img{display:block;width:100%;border:1px solid var(--line);border-radius:4px}figcaption{font-size:.78rem;color:var(--muted);margin-top:.35rem}
+.section-head{align-items:baseline;flex-wrap:wrap}
+.table-wrap{margin-top:1.4rem}
+table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:.68rem .8rem .68rem 0;vertical-align:middle}
+thead th{font-size:.8rem;letter-spacing:.015em;color:var(--muted);font-weight:680;border-bottom:2px solid #a6b5b1}
+tbody tr{border-bottom:1px solid var(--line)}
+tbody th{font-size:.94rem;font-weight:620}
+td strong{font-size:.93rem}td small{font-size:.76rem;color:var(--muted);margin-left:.55rem}
+.bar{display:block;width:95%;height:4px;background:#dfe4df;margin-top:4px}
+.bar i{display:block;height:100%;background:var(--sea)}td:last-child .bar i{background:var(--blue)}
+.examples{margin-top:1rem}.item{display:grid;grid-template-columns:minmax(10rem,1fr) 1.5fr auto;gap:1rem;align-items:center;border-bottom:1px solid var(--line);padding:1rem 0}
+.example-title{color:var(--sea);font-weight:650}.example-desc{color:var(--muted)}.arrow{color:var(--sea)}
+.access{margin-bottom:.5rem}.access>a{display:inline-block;margin-top:.8rem}
+footer{padding-block:1.15rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+a:focus-visible{outline:2px solid var(--sea);outline-offset:4px}
+@media(max-width:650px){.mesh{grid-template-columns:1fr}.mesh figure{max-width:400px}.item{grid-template-columns:1fr auto;gap:.15rem .6rem}.example-desc{grid-column:1}.arrow{grid-column:2;grid-row:1/3} th,td{padding-right:.45rem}td small{display:block;margin:0}.tracks{gap:.5rem;margin-bottom:1rem}.track{padding:.48rem .7rem}.track small{font-size:.74rem}header nav{gap:.65rem}.table-wrap th:first-child{width:36%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="https://svdailab.com/">SVD AI Lab</a><nav aria-label="Main navigation"><a href="#leaderboard">Leaderboard</a><a href="#examples">Examples</a><a href="https://github.com/svd-ai-lab/cae-bench">GitHub ↗</a></nav></header>
+<main>
+<div class="intro"><h1>CAE Bench</h1><p>Evaluating AI agents on computer-aided engineering tasks.</p></div>
+<nav class="tracks" aria-label="Benchmark tracks"><a class="track" href="#mesh"><strong>Mesh</strong><small>Active track</small></a><span class="track planned"><strong>Geometry Cleanup</strong><small>Planned</small></span></nav>
+<section id="mesh" class="mesh">
+<div><h2>Mesh</h2><p>Can an agent recover a failed simulation or improve its accuracy by changing the mesh? Agents work on native engineering models and submit a mesh and the resulting physical fields.</p>
+<div class="links"><a href="#examples">Explore examples ↓</a><a href="https://ccnnz4agmmn2.feishu.cn/file/RyQZbqIsgokH1dxt96HcmU7Gn5g">Paper (Feishu sign-in) ↗</a></div></div>
+<figure><a href="rolling-contact.webp" aria-label="Expand the transient rolling contact figure"><img src="rolling-contact.webp" width="1400" height="760" style="height:auto" alt="Meshes and stress profiles for the expert, default and agent solutions in a rolling contact simulation."></a><figcaption>Transient rolling contact · Pipe-wall stress at 4 s</figcaption></figure>
+</section>
+<section id="leaderboard"><div class="section-head"><h2>Mesh leaderboard</h2><a class="download" href="https://github.com/svd-ai-lab/cae-bench/blob/main/Mesh/leaderboard.json">Score data ↗</a></div>
+<p class="summary">The paper cohort includes 47 recovery tasks and 22 optimization tasks. Solvability measures successful recovery on independent replay. Optimization measures how often the agent reduces field error against the default mesh across all three reference solutions.</p>
+<div class="table-wrap"><table aria-label="Mesh leaderboard, paper cohort"><thead><tr><th scope="col">Model</th><th scope="col">Solvability</th><th scope="col">Lower RMSE than default mesh</th></tr></thead><tbody>
+<tr><th scope="row">GPT-6.2-Astra</th><td><strong>80.9%</strong><small>38/47</small><span class="bar" aria-hidden="true"><i style="width:80.9%"></i></span></td><td><strong>72.7%</strong><small>16/22</small><span class="bar" aria-hidden="true"><i style="width:72.7%"></i></span></td></tr>
+<tr><th scope="row">Claude Opus 5.5</th><td><strong>78.7%</strong><small>37/47</small><span class="bar" aria-hidden="true"><i style="width:78.7%"></i></span></td><td><strong>72.7%</strong><small>16/22</small><span class="bar" aria-hidden="true"><i style="width:72.7%"></i></span></td></tr>
+<tr><th scope="row">GPT-6.2-Sol</th><td><strong>70.2%</strong><small>33/47</small><span class="bar" aria-hidden="true"><i style="width:70.2%"></i></span></td><td><strong>68.2%</strong><small>15/22</small><span class="bar" aria-hidden="true"><i style="width:68.2%"></i></span></td></tr>
+<tr><th scope="row">Kimi K3.1 Pro</th><td><strong>66.0%</strong><small>31/47</small><span class="bar" aria-hidden="true"><i style="width:66.0%"></i></span></td><td><strong>59.1%</strong><small>13/22</small><span class="bar" aria-hidden="true"><i style="width:59.1%"></i></span></td></tr>
+<tr><th scope="row">Qwen-3.8 Flash</th><td><strong>44.7%</strong><small>21/47</small><span class="bar" aria-hidden="true"><i style="width:44.7%"></i></span></td><td><strong>27.3%</strong><small>6/22</small><span class="bar" aria-hidden="true"><i style="width:27.3%"></i></span></td></tr>
+<tr><th scope="row">GLM-5.3 Flash</th><td><strong>40.4%</strong><small>19/47</small><span class="bar" aria-hidden="true"><i style="width:40.4%"></i></span></td><td><strong>9.1%</strong><small>2/22</small><span class="bar" aria-hidden="true"><i style="width:9.1%"></i></span></td></tr>
+<tr><th scope="row">MiniMax M3.1 Flash</th><td><strong>21.3%</strong><small>10/47</small><span class="bar" aria-hidden="true"><i style="width:21.3%"></i></span></td><td><strong>0.0%</strong><small>0/22</small><span class="bar" aria-hidden="true"><i style="width:0.0%"></i></span></td></tr>
+</tbody></table></div>
+</section>
+<section id="examples"><h2>Paper examples</h2><p class="summary">Each guide starts from a public COMSOL model and describes how to prepare the task locally.</p>
+<div class="examples">
+<a class="item" href="https://github.com/svd-ai-lab/cae-bench/tree/main/Mesh/rotating-pipe-swirling-jet"><span class="example-title">Rotating pipe flow</span><span class="example-desc">Recover the swirling flow field with a graded near-wall mesh.</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="item" href="https://github.com/svd-ai-lab/cae-bench/tree/main/Mesh/silicon-on-insulator-modulator"><span class="example-title">Silicon photonic modulator</span><span class="example-desc">Mesh the silicon ridge and recover the electron-concentration field.</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="item" href="https://github.com/svd-ai-lab/cae-bench/tree/main/Mesh/transient-rolling-contact"><span class="example-title">Transient rolling contact</span><span class="example-desc">Refine the flexible pipe wall to reduce contact stress error.</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="item" href="https://github.com/svd-ai-lab/cae-bench/tree/main/Mesh/contact-switch"><span class="example-title">Copper contact switch</span><span class="example-desc">Improve current density and stress at the electrical contact.</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="item" href="https://github.com/svd-ai-lab/cae-bench/tree/main/Mesh/chip-cooling"><span class="example-title">Chip cooling</span><span class="example-desc">Run the semiconductor heat-sink study featured in the appendix.</span><span class="arrow" aria-hidden="true">↗</span></a>
+</div></section>
+<section id="access" class="access"><h2>Full task set</h2><p>Research teams can request access to additional tasks under a nondisclosure agreement.</p><a class="download" href="mailto:jiweiqi@svdailab.com?subject=CAE%20Bench%20task%20access">Request access ↗</a></section>
+</main><footer><a href="https://svdailab.com/">SVD AI Lab</a><a href="#mesh">Mesh track ↑</a></footer>
+</body></html>

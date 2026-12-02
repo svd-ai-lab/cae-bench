@@ -1,0 +1,26 @@
+{
+  "objective": "Resolve the steady-state current density magnitude and von Mises stress in the copper hooks near their contact surfaces with 1 mV applied across the switch.",
+  "fields": {
+    "current_density": {
+      "expression": "ec.normJ",
+      "unit": "A/m^2",
+      "physics": "ec",
+      "coordinate_frame": "material"
+    },
+    "von_mises": {
+      "expression": "solid.misesGp",
+      "unit": "Pa",
+      "physics": "solid",
+      "coordinate_frame": "material"
+    }
+  },
+  "title": "Copper contact switch",
+  "regime": "Optimization",
+  "source_file": "contact_switch.mph",
+  "source_url": "https://www.comsol.com/model/contact-switch-4119",
+  "refinement_levels": [
+    0.9,
+    0.8
+  ],
+  "study": "Study 1"
+}

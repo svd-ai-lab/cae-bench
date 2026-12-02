@@ -1,0 +1,29 @@
+public class GridSpec {
+ public static final String UNIT="m";
+ public static final double SCALE=1.0;
+ public static final String STUDY="";
+ public static final int[] SHAPE={81,33,73};
+ public static final double[] LOW={-0.033,-0.002,-0.0149};
+ public static final double[] HIGH={-0.017,0.002,0.0};
+ public static final String[] FIELDS={"current_density","von_mises"};
+ public static final String[] EXPRESSIONS={"ec.normJ","solid.misesGp"};
+ public static final String[] UNITS={"A/m^2","Pa"};
+ public static final String[] COMPONENTS={"comp1","comp1"};
+ public static final String[] GEOMETRIES={"geom1","geom1"};
+ public static final String[] STUDY_STEP_TYPES={"",""};
+ public static final String[] STUDY_STEP_LABELS={"",""};
+ public static final String[] PHYSICS={"ec","solid"};
+ public static final int[] ENTITY_DIMENSIONS={3,3};
+ public static final boolean[] MASK_PROJECTED_BOUNDARY_POINTS={false,false};
+ public static final double[] EXTENTS={0,0};
+ public static final String[] MATERIAL_SELECTIONS={"",""};
+ public static final String[] SELECTIONS={"",""};
+ public static final String[] COORDINATE_FRAMES={"material","material"};
+ public static final boolean[] LOWERCASE_MATERIAL_COORDINATES={false,false};
+ public static final String[] PARAMETERS={"",""};
+ public static final String[][] STATE_PARAMETERS={{},{}};
+ public static final double[][] STATE_VALUES={{},{}};
+ public static final String[][] OUTER_PARAMETERS={{},{}};
+ public static final double[][] OUTER_VALUES={{},{}};
+ public static final String[] SOLUTIONS={"sol1","sol1"};
+}
