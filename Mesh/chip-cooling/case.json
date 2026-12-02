@@ -14,5 +14,8 @@
   "title": "Chip cooling",
   "regime": "Appendix example",
   "source_file": "chip_cooling.mph",
-  "source_url": "https://www.comsol.com/model/electronic-chip-cooling-47721"
+  "source_url": "https://www.comsol.com/model/electronic-chip-cooling-47721",
+  "source_download_url": "https://www.comsol.com/model/download/1548081/chip_cooling.mph",
+  "source_build": "6.4.0.258",
+  "source_sha256": "d6fec16ec568737fadbe5810c73084b57550ab6e1e5302a758bc211948a6ae0d"
 }

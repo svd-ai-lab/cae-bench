@@ -22,5 +22,7 @@
     0.9,
     0.8
   ],
-  "study": "Study 1"
+  "study": "Study 1",
+  "source_download_url": "https://www.comsol.com/model/download/1546911/contact_switch.mph",
+  "source_build": "6.4.0.258"
 }

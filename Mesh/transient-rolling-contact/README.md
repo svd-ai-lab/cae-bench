@@ -2,7 +2,8 @@
 
 Von Mises stress in the wall of the hollow flexible pipe at t = 4 s after release into the rigid half-pipe. Retain the original gravity load and stick–slip contact law; compare the pipe wall in its original material coordinates. Use **Study 1**. Export `solid.misesGp` (Pa).
 
-1. Open the [official COMSOL model page](https://www.comsol.com/model/transient-rolling-contact-39561). Under **Download Files**, obtain `transient_rolling_contact.mph` for COMSOL 6.4, or open that model in the installed Application Libraries and save a local copy.
+1. Open the [official COMSOL model page](https://www.comsol.com/model/transient-rolling-contact-39561). Under **Download Files**, obtain [`transient_rolling_contact.mph`](https://www.comsol.com/model/download/1590561/transient_rolling_contact.mph) (model build 6.4.0.257), or open that model in the installed Application Libraries and save a local copy.
+   The archived upstream file SHA-256 is `3f51d042fd214588a57da0630f4d740c5bec136e99af0680c369794d0bab16a8`.
 2. From the repository's `Mesh/` directory, set `SOURCE` to your copy and run the preparation command:
 
    ```sh

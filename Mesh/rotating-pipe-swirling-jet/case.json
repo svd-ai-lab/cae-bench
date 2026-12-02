@@ -17,5 +17,8 @@
   "title": "Axially rotating pipe",
   "regime": "Recovery",
   "source_file": "rotating_pipe_swirling_jet.mph",
-  "source_url": "https://www.comsol.com/model/axially-rotating-pipe-and-swirling-jet-turbulent-flows-140251"
+  "source_url": "https://www.comsol.com/model/axially-rotating-pipe-and-swirling-jet-turbulent-flows-140251",
+  "source_download_url": "https://www.comsol.com/model/download/1521901/rotating_pipe_swirling_jet.mph",
+  "source_build": "6.4.0.257",
+  "source_sha256": "83c77a64cea7b24e8a260f2f2cb6de026b8a921ba84272f9e8b9c5c23b66144b"
 }

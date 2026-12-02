@@ -2,7 +2,8 @@
 
 Resolve the electron concentration across the silicon slab and ridge of the optical modulator at a bias parameter of 5 V. Use **Study 1_Semiconductor**. Export `semi.N` (1/m^3).
 
-1. Open the [official COMSOL model page](https://www.comsol.com/model/silicon-on-insulator-modulator-148411). Under **Download Files**, obtain `silicon_on_insulator_modulator.mph` for COMSOL 6.4, or open that model in the installed Application Libraries and save a local copy.
+1. Open the [official COMSOL model page](https://www.comsol.com/model/silicon-on-insulator-modulator-148411). Under **Download Files**, obtain [`silicon_on_insulator_modulator.mph`](https://www.comsol.com/model/download/1635431/silicon_on_insulator_modulator.mph) (model build 6.4.0.427), or open that model in the installed Application Libraries and save a local copy.
+   The archived upstream file SHA-256 is `51ab3dcacb10e1107215dd40fb296df56c691fd5b891bf99266144703ffb919c`.
 2. From the repository's `Mesh/` directory, set `SOURCE` to your copy and run the preparation command:
 
    ```sh

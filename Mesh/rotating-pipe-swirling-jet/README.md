@@ -2,7 +2,8 @@
 
 Resolve the mean flow speed across the periodic rotating-pipe section at swirl ratio Ns = 0.5. Use **Study 1**. Export `spf.U` (m/s).
 
-1. Open the [official COMSOL model page](https://www.comsol.com/model/axially-rotating-pipe-and-swirling-jet-turbulent-flows-140251). Under **Download Files**, obtain `rotating_pipe_swirling_jet.mph` for COMSOL 6.4, or open that model in the installed Application Libraries and save a local copy.
+1. Open the [official COMSOL model page](https://www.comsol.com/model/axially-rotating-pipe-and-swirling-jet-turbulent-flows-140251). Under **Download Files**, obtain [`rotating_pipe_swirling_jet.mph`](https://www.comsol.com/model/download/1521901/rotating_pipe_swirling_jet.mph) (model build 6.4.0.257), or open that model in the installed Application Libraries and save a local copy.
+   The archived upstream file SHA-256 is `83c77a64cea7b24e8a260f2f2cb6de026b8a921ba84272f9e8b9c5c23b66144b`.
 2. From the repository's `Mesh/` directory, set `SOURCE` to your copy and run the preparation command:
 
    ```sh

@@ -17,5 +17,8 @@
   "title": "Silicon photonic modulator",
   "regime": "Recovery",
   "source_file": "silicon_on_insulator_modulator.mph",
-  "source_url": "https://www.comsol.com/model/silicon-on-insulator-modulator-148411"
+  "source_url": "https://www.comsol.com/model/silicon-on-insulator-modulator-148411",
+  "source_download_url": "https://www.comsol.com/model/download/1635431/silicon_on_insulator_modulator.mph",
+  "source_build": "6.4.0.427",
+  "source_sha256": "51ab3dcacb10e1107215dd40fb296df56c691fd5b891bf99266144703ffb919c"
 }

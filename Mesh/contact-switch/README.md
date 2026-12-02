@@ -2,7 +2,7 @@
 
 Resolve the steady-state current density magnitude and von Mises stress in the copper hooks near their contact surfaces with 1 mV applied across the switch. Use **Study 1** (`std1`), including both stationary steps. Export `ec.normJ` (A/m^2); `solid.misesGp` (Pa).
 
-1. Open the [official COMSOL model page](https://www.comsol.com/model/contact-switch-4119). Under **Download Files**, obtain `contact_switch.mph` for COMSOL 6.4, or open that model in the installed Application Libraries and save a local copy.
+1. Open the [official COMSOL model page](https://www.comsol.com/model/contact-switch-4119). Under **Download Files**, obtain [`contact_switch.mph`](https://www.comsol.com/model/download/1546911/contact_switch.mph) (model build 6.4.0.258), or open that model in the installed Application Libraries and save a local copy.
 2. From the repository's `Mesh/` directory, set `SOURCE` to your copy and run the preparation command:
 
    ```sh

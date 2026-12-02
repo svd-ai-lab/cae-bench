@@ -19,5 +19,8 @@
   "refinement_levels": [
     1,
     2
-  ]
+  ],
+  "source_download_url": "https://www.comsol.com/model/download/1590561/transient_rolling_contact.mph",
+  "source_build": "6.4.0.257",
+  "source_sha256": "3f51d042fd214588a57da0630f4d740c5bec136e99af0680c369794d0bab16a8"
 }

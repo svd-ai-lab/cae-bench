@@ -2,7 +2,8 @@
 
 Resolve the temperature distribution in the semiconductor chip under forced-air heat-sink cooling with surface-to-surface radiation. Use **Study 2 With Radiation**. Export `T` (K).
 
-1. Open the [official COMSOL model page](https://www.comsol.com/model/electronic-chip-cooling-47721). Under **Download Files**, obtain `chip_cooling.mph` for COMSOL 6.4, or open that model in the installed Application Libraries and save a local copy.
+1. Open the [official COMSOL model page](https://www.comsol.com/model/electronic-chip-cooling-47721). Under **Download Files**, obtain [`chip_cooling.mph`](https://www.comsol.com/model/download/1548081/chip_cooling.mph) (model build 6.4.0.258), or open that model in the installed Application Libraries and save a local copy.
+   The archived upstream file SHA-256 is `d6fec16ec568737fadbe5810c73084b57550ab6e1e5302a758bc211948a6ae0d`.
 2. From the repository's `Mesh/` directory, set `SOURCE` to your copy and run the preparation command:
 
    ```sh
