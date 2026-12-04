@@ -34,6 +34,11 @@
       "lower_rmse_than_default": 2
     },
     {
+      "model": "MiniMax M4",
+      "recovered": 17,
+      "lower_rmse_than_default": 1
+    },
+    {
       "model": "MiniMax M3.1 Flash",
       "recovered": 10,
       "lower_rmse_than_default": 0
